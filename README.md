@@ -17,7 +17,7 @@ It fetches real-time weather data using the OpenWeather API.
 - OpenWeather API
 
 ## Live Demo
-(Coming Soon)
+https://anmol2074.github.io/Weather-API/
 
 ## Author
 Anmol Verma
