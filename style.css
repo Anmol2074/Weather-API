@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  width: 100%;
+  padding: 15px 25px;
+  background: linear-gradient(
+    90deg,
+    #050505 0%,     /* left black */
+    #0b1d33 40%,    /* very dark blue */
+    #1e3c72 50%,    /* little blue in center */
+    #0b1d33 60%,    /* very dark blue */
+    #050505 100%    /* right black */
+  );
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo,
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ================= BODY ================= */
+body {
+  min-height: 100vh;
+  background: #0b1220; /* deep navy-black */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+/* ================= CARD ================= */
+.card {
+  margin-top: 50px;
+  width: 90%;
+  max-width: 420px;
+  background: linear-gradient(180deg, #e3efff, #edf4ff);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+  text-align: center;
+}
+
+/* ================= SEARCH ================= */
+.search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-btn {
+  padding: 10px 18px;
+  background: #2a5298;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ================= WEATHER ================= */
+.weather {
+  display: none;
+}
+
+.weather-icon {
+  font-size: 80px;
+  margin: 15px 0;
+
+  /* icon ka actual color JS se aata rahega */
+  
+  /* 🔥 ICON SHAPE OUTLINE */
+  -webkit-text-stroke: 1px #000;   /* black outline */
+  text-stroke: 1px #000;           /* fallback */
+}
+
+
+.temp {
+  font-size: 44px;
+}
+
+.city {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* ================= DETAILS ================= */
+.details {
+  display: flex;
+  justify-content: space-between;
+}
+
+.col {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.col i {
+  font-size: 28px;
+  color: #2a5298;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.col p:first-child {
+  font-weight: bold;
+}
